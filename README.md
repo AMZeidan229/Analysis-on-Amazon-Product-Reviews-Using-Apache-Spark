@@ -1,6 +1,6 @@
 # Sentiment Analysis of Amazon Reviews with Apache Spark
 
-CSCI461 Introduction to Big Data project. Predicts whether a review is positive or negative
+Predicts whether a review is positive or negative
 and measures how F1-score and training time change with 10%, 50% and 100% of the data.
 
 ## Data
